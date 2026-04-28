@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Newspaper</title>
+
+<style>
+*{
+  box-sizing:border-box;
+  font-family:"Times New Roman", serif;
+}
+
+body{
+  background:#e5e5e5;
+  margin:0;
+  padding:20px;
+}
+
+.newspaper{
+
+  padding:30px;
+}
+
+.header h1{
+  text-align:center;
+  font-size:50px;
+  letter-spacing:2px;
+  margin:0;
+}
+
+.title-line{
+  border-top:2px solid black;
+  margin:10px 0;
+}
+
+.meta{
+  text-align:center;
+  font-size:13px;
+  letter-spacing:1px;
+}
+
+
+.meta-line{
+  border-top:2px solid black;
+  margin:10px 0 ;
+}
+
+
+.content{
+  display:flex;
+}
+
+
+.column{
+  flex:1;
+  padding:0 15px;
+  border-left:1px solid black;
+}
+
+.column:first-child{
+  border-left:none;
+}
+
+.heading-normal{
+  text-align:center;
+  font-size:22px;
+  margin-bottom:6px;
+}
+
+.heading-italic{
+  text-align:center;
+  font-size:22px;
+  font-style:italic;
+  margin-bottom:6px;
+}
+
+.author{
+  display:flex;                 
+  flex-direction:column;
+  align-items:center;           
+  justify-content:center;
+  font-size:14px;
+  margin:10px 0;
+  text-align:center;
+}
+
+.author::before,
+.author::after{
+  content:"";
+  width:55px;
+  border-top:1px solid black;
+  margin:6px 0;
+}
+
+.no-line::before,
+.no-line::after{
+  display:none;
+}
+
+.big-author{
+  font-size:24px;
+}
+.big-author1{
+    font-size:20px;
+}
+
+.column p{
+  font-size:14px;
+  text-align:justify;
+  line-height:1.45;
+}
+</style>
+</head>
+
+<body>
+
+<div class="newspaper">
+
+  <div class="header">
+    <h1>NEWSPAPER TITLE</h1>
+  </div>
+
+  <div class="title-line"></div>
+
+  <div class="meta">
+    STATE, COUNTRY &nbsp; MONDAY 25 SEPTEMBER 2023 &nbsp; 10 PAGES
+  </div>
+
+  <div class="meta-line"></div>
+
+  <div class="content">
+
+    <div class="column">
+      <div class="heading-normal"><b>First<br>Subheading</b></div>
+      <div class="author">author Name</div>
+      <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Dolorem rem debitis ullam totam vel dicta eos.</p>
+    </div>
+
+    <div class="column">
+  <div class="heading-normal">SUB TITLE</div>
+  <div class="author no-line big-author"><b>Author Name</b></div>
+  <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Dolorem rem debitis ullam totam vel dicta eos.</p>
+</div>
+
+
+    <div class="column">
+      <div class="heading-normal"><b>INTERSTING<br>TITLE</b></div>
+      <div class="author big-author1"><b>Author Name</b></div>
+      <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Dolorem rem debitis ullam totam vel dicta eos.</p>
+    </div>
+
+    <div class="column">
+      <div class="heading-italic"><b>Sub Heading</b></div>
+      <div class="author">Author Name</div>
+      <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Dolorem rem debitis ullam totam vel dicta eos.</p>
+    </div>
+
+    <div class="column">
+      <div class="heading-normal"><b>SUB HEADING</b></div>
+      <div class="author">by AUTHOR NAME</div>
+      <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Dolorem rem debitis ullam totam vel dicta eos.</p>
+    </div>
+
+  </div>
+
+</div>
+
+</body>
+</html>
